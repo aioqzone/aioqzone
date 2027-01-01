@@ -709,11 +709,11 @@ wheels = [
 
 [[package]]
 name = "imagesize"
-version = "2.0.2"
+version = "2.0.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/4e/fb/adf4e1fb668393ecc68a7bc6dda026fc9c398aebe9c9f087ef0b30084dba/imagesize-2.0.2.tar.gz", hash = "sha256:04bb6059acb22cbc4bc4bd6f292bd8ade46cd9fa0aa26095eb94e21611d38196", size = 1884037, upload-time = "2026-12-26T16:34:24.764Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c0/a8/2c59155d7fc553f74977091f0ee0a1f0263d5757d9df958cdbef3fd6d55b/imagesize-2.0.3.tar.gz", hash = "sha256:b8ab763e4ccac42ba1c74a8de03beecb663ec2a826bc3394c939e97980880608", size = 1886292, upload-time = "2027-01-01T13:01:05.186Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/be/8a/6fb4f94d59d54be96b336705c5612ec887d623e1f2ceeda4bbf1ebb236bd/imagesize-2.0.2-py3-none-any.whl", hash = "sha256:773fe3b5e22e47d08165711c7ac7e5d76bb1093d906bfe2e6e4492915085b180", size = 14903, upload-time = "2026-12-26T16:34:23.747Z" },
+    { url = "https://files.pythonhosted.org/packages/d3/9d/359f17f5ae3682c84451cd211d56bf01b4daa7fceb5ccb64be31a8b43d03/imagesize-2.0.3-py3-none-any.whl", hash = "sha256:db707a48f86200feb69d329b1b41af53c87354aa094987e542f7f1f3623838c5", size = 16061, upload-time = "2027-01-01T13:01:04.084Z" },
 ]
 
 [[package]]
